@@ -1,5 +1,7 @@
 # EPA NET MCP Bridge (`epanet-mcp`)
 
+<img src="docs/logo.svg" alt="epanet-mcp logo" width="120">
+
 Universal Model Context Protocol (MCP) Bridge connecting AI coding agents (Claude Desktop, Google Antigravity, VS Code Copilot, Cursor) to **EPA NET** for water distribution network simulation, municipal pipeline sizing, hydraulic gradient calculation, and `.inp` model generation.
 
 Part of the **Autodesk & Civil/Architecture Ecosystem** orchestrated via [`autodesk-mcp`](https://github.com/Aaradhya-Dev-Tamrakar/autodesk-mcp).
